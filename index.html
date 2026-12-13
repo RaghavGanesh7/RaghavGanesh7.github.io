@@ -1,21 +1,33 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Raghav Ganesh — Full-Stack Developer</title>
-    <meta name="description" content="Full-Stack Developer specialising in React, Next.js, and .NET Web API." />
-    <meta name="author" content="Raghav Ganesh" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/assets/index-DygDjmz9.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CDjT6y_P.css">
+    <meta charset="utf-8" />
+    <title>Raghav Ganesh — moved to raghavganesh7.online</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="https://raghavganesh7.online/" />
+    <script>
+      // This site moved to https://raghavganesh7.online. Old links used hash
+      // routes (/#/chess-dex/...), which only the browser can see, so map
+      // them here. Plain anchors like #about are kept.
+      (function () {
+        var base = 'https://raghavganesh7.online';
+        var hash = window.location.hash;
+        var path = '/';
+        if (hash.indexOf('#/') === 0) {
+          var route = hash.slice(1).split('?')[0].replace(/\/+$/, '');
+          var routes = {
+            '/chess-dex': '/chess-dex/',
+            '/chess-dex/privacy-policy': '/chess-dex/privacy-policy/',
+          };
+          path = routes[route] || '/';
+          hash = '';
+        }
+        window.location.replace(base + path + hash);
+      })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://raghavganesh7.online/" /></noscript>
   </head>
-
   <body>
-    <div id="root"></div>
-    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
+    <p>This site has moved to <a href="https://raghavganesh7.online/">raghavganesh7.online</a>.</p>
   </body>
 </html>
